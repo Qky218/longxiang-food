@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>龙祥街食鉴 · 开元校区觅食指南</title>
+<meta name="description" content="洛阳龙祥街 15 家店的个人探店记录，面向开元校区附近大学生：吃什么、怎么点、几点去、一条街怎么走完。">
+<meta name="theme-color" content="#0F0C0A">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23E5462F'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23F6EDE3' font-family='sans-serif' font-weight='bold'%3E食%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<a class="skip" href="#eat">跳到推荐</a>
+
+<header class="site-head" id="site-head">
+  <a class="brand" href="#top">
+    <span class="brand-mark">食</span>
+    <span class="brand-text">
+      <strong>龙祥街食鉴</strong>
+      <em>开元校区 · 觅食指南</em>
+    </span>
+  </a>
+  <nav class="site-nav" aria-label="页面导航">
+    <a href="#street">这条街</a>
+    <a href="#eat">吃什么</a>
+    <a href="#route">怎么走</a>
+  </nav>
+  <button class="btn-random" type="button" id="random-btn">
+    <span class="rb-icon" aria-hidden="true">🎲</span><span class="rb-text">今晚吃什么</span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="kicker"><span class="dot"></span>洛阳 · 龙祥街 · 开元大道旁</p>
+        <h1>这条街不长，<br>但够你吃一学期。</h1>
+        <p class="lede">15 家我吃过还想再去的店。人均 4 元到 40 元，最远走十分钟。不是榜单，是<strong>「今晚到底吃哪家」</strong>的答案。</p>
+        <div class="stats" aria-label="收录概况">
+          <div class="stat"><span class="stat-num">15</span><span class="stat-lab">家店</span></div>
+          <div class="stat"><span class="stat-num">4<small>元起</small></span><span class="stat-lab">人均最低</span></div>
+          <div class="stat"><span class="stat-num">10<small>分钟</small></span><span class="stat-lab">走完整条街</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="cta" href="#eat">开始挑店 <span aria-hidden="true">→</span></a>
+          <a class="cta ghost" href="#route">看吃法路线</a>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <img src="img/mianjin-dawang.jpg" alt="第一家面筋大王的绿色老字号招牌、红色门头，台面上排满待烤的手工面筋" width="820" height="820" fetchpriority="high">
+        <figcaption><span class="cap-loc">龙祥街 · 中段</span>开了十几年的面筋摊，台面一直是满的</figcaption>
+      </figure>
+    </div>
+
+    <div class="hero-strip">
+      <div class="strip-track">
+        <span>龙祥街</span><i>·</i><span>手工烤面筋</span><i>·</i><span>六元里脊肉饼</span><i>·</i><span>红枣莲子粥</span><i>·</i><span>湖南杀猪粉</span><i>·</i><span>铜锅火锅鸡</span><i>·</i><span>现烤蛋挞</span><i>·</i><span>夜宵到十点</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 街区介绍 ============ -->
+  <section class="band" id="street">
+    <div class="band-head">
+      <p class="tag"><span>01</span>这条街</p>
+      <h2>从开元大道拐进去，<br>一条街就是半个食堂。</h2>
+    </div>
+
+    <div class="street-grid">
+      <div class="street-copy">
+        <p>官方和店招上写的是<strong>龙祥街</strong>，网上很多攻略写成「龙翔街」，说的是同一条。它就在开元大道边上，开元校区出门过个马路就到，一条街挤着上百家小店和摊位。</p>
+        <p>这条街的好处是<strong>密度</strong>：从北口走到底用不了十分钟，但你能在里面解决早饭、正餐、夜宵和甜品。人均从 4 块钱的粥到 40 块的干锅，同一个价格带里永远有好几家在抢你。</p>
+        <p>所以我只写了一件事：<strong>什么时候、花多少钱、进哪家、点什么</strong>。下面 15 家都是我自己去吃过、还会再去的，详情里写清楚了怎么点、什么时候去、有什么要注意的。</p>
+      </div>
+
+      <ol class="street-map" aria-label="龙祥街分段示意">
+        <li><span class="seg">北口</span><span class="seg-note">靠开元大道，粥铺、灌饼、肉饼都在这一头，早上最热闹</span></li>
+        <li><span class="seg">中段</span><span class="seg-note">面筋、香葱大饼、烧烤摊，晚上灯最亮的一段</span></li>
+        <li><span class="seg">南段</span><span class="seg-note">米线、快餐、甜品，坐下来吃的那一类</span></li>
+        <li><span class="seg">商业街</span><span class="seg-note">干锅、火锅鸡、聚餐主力，人多就往这边走</span></li>
+        <li><span class="seg">轩华步行街</span><span class="seg-note">一楼还有米粉店，藏在楼里但值得拐进去</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 推荐卡片 ============ -->
+  <section class="band band-eat" id="eat">
+    <div class="band-head">
+      <p class="tag"><span>02</span>吃什么</p>
+      <h2>15 家，按你今晚的状态挑。</h2>
+      <p class="band-sub">点开卡片看详情：怎么点、几点去、要注意什么。</p>
+    </div>
+
+    <div class="filters">
+      <div class="filter-row" role="group" aria-label="按场景筛选">
+        <span class="filter-lab">场景</span>
+        <div class="chips" id="scene-chips">
+          <button class="chip-btn is-on" type="button" data-scene="all">全部</button>
+          <button class="chip-btn" type="button" data-scene="one">一个人</button>
+          <button class="chip-btn" type="button" data-scene="two">两个人</button>
+          <button class="chip-btn" type="button" data-scene="group">一群人</button>
+          <button class="chip-btn" type="button" data-scene="morning">早餐</button>
+          <button class="chip-btn" type="button" data-scene="night">夜宵</button>
+          <button class="chip-btn" type="button" data-scene="sweet">甜品</button>
+        </div>
+      </div>
+      <div class="filter-row" role="group" aria-label="按价位筛选">
+        <span class="filter-lab">人均</span>
+        <div class="chips" id="price-chips">
+          <button class="chip-btn is-on" type="button" data-price="all">全部</button>
+          <button class="chip-btn" type="button" data-price="p1">10 元内</button>
+          <button class="chip-btn" type="button" data-price="p2">20 元内</button>
+          <button class="chip-btn" type="button" data-price="p3">20 元以上</button>
+        </div>
+      </div>
+      <p class="filter-count" aria-live="polite"><span id="count">15</span> / 15 家</p>
+    </div>
+
+    <div class="shop-grid" id="shop-grid">
+
+      <!-- 1 -->
+      <article class="shop" data-scene="night group" data-price="p3" id="shop-lige">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-lige">
+          <span class="shop-thumb"><img src="img/lige-chuan.jpg" alt="李哥野摊溜达串的灯箱摊位，台面上摆满待烤的串" width="820" height="820" loading="lazy"><span class="shop-price">人均 25 左右</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">李哥野摊溜达串</span>
+            <span class="shop-blurb">天黑以后，这条街最亮的那盏灯。</span>
+            <span class="shop-chips"><span class="chip">烧烤</span><span class="chip">路边摊</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-lige" hidden>
+          <p>老板把串摆满一整个台面，自己拿盆挑，挑完递过去烤。冬天站在路边等，手是冷的，接过来那一下是热的。摊位底下那行字写得挺中二——「老巷子里的烧烤摊，住着我们肆意挥霍的青春」——但站在这儿等串的时候，确实有点那个意思。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>先挑肉串和烤肠，面筋、蔬菜往后放。一把一把拿，别客气。</dd></div>
+            <div><dt>提醒</dt><dd>只有晚上出摊，风大的时候可能不出；没有座位，站着吃或者拎走。</dd></div>
+            <div><dt>适合</dt><dd>夜宵、一群人在路边收尾</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="shop" data-scene="morning night one" data-price="p1" id="shop-yangjie">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-yangjie">
+          <span class="shop-thumb"><img src="img/yangjie-zhou.jpg" alt="阳姐粥铺的绿色招牌和几桶现舀的热粥" width="820" height="820" loading="lazy"><span class="shop-price">4–5.5 元</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">阳姐粥铺（红枣莲子粥）</span>
+            <span class="shop-blurb">吃腻了重口，来一杯热的。</span>
+            <span class="shop-chips"><span class="chip">粥品</span><span class="chip">清淡</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-yangjie" hidden>
+          <p>几个不锈钢保温桶并排立着，盖子一揭全是热气。红枣莲子粥是招牌，甜口，料给得实在，捧在手里从手心暖到胃。要喝凉的，旁边还有绿豆冰沙。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>红枣莲子粥中杯就够；想解暑就换绿豆冰沙。</dd></div>
+            <div><dt>提醒</dt><dd>现舀的，烫，别急着喝。</dd></div>
+            <div><dt>适合</dt><dd>早餐、夜宵之后收个尾</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="shop" data-scene="one morning night" data-price="p1" id="shop-liuyuan">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-liuyuan">
+          <span class="shop-thumb"><img src="img/liuyuan-liji.jpg" alt="6元里脊肉饼的红底白字招牌，写着龙祥街仅此一家" width="820" height="820" loading="lazy"><span class="shop-price">6 元起</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">6 元里脊肉饼</span>
+            <span class="shop-blurb">六块钱，一口下去是实在的。</span>
+            <span class="shop-chips"><span class="chip">饼类</span><span class="chip">速食</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-liuyuan" hidden>
+          <p>里脊现炸，饼是热的，酱刷得厚。招牌旁边竖着一块小牌子：「龙祥街仅此一家，绝无分店」——老板对这块牌子挺自豪。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>赶时间点基础款，出餐快；不赶时间加个蛋，更顶饱。</dd></div>
+            <div><dt>提醒</dt><dd>饭点要排一会儿，队伍看着长，走得也快。</dd></div>
+            <div><dt>适合</dt><dd>赶课、一个人解决一顿</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="shop" data-scene="one night" data-price="p1" id="shop-mianjin">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-mianjin">
+          <span class="shop-thumb"><img src="img/mianjin-dawang.jpg" alt="第一家面筋大王的绿色老字号招牌与红色门头，台面上排满烤面筋" width="820" height="820" loading="lazy"><span class="shop-price">面筋 10 元起</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">第一家面筋大王 · 过把瘾手工烤面筋</span>
+            <span class="shop-blurb">龙祥街老牌，烤面筋界的常驻选手。</span>
+            <span class="shop-chips"><span class="chip">烤面筋</span><span class="chip">香辣</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-mianjin" hidden>
+          <p>招牌上写着「龙祥街老字号，经营十余年」。面筋是手工卷的，一根根排在台面上，烤到起泡刷酱，料撒得狠。这种店开十年不靠装修，靠的是排队的人。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>按把拿最划算；辣度可以调，怕辣提前说一声。</dd></div>
+            <div><dt>提醒</dt><dd>面筋要趁热吃，凉了发硬。</dd></div>
+            <div><dt>适合</dt><dd>边走边吃、一个人的夜宵</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="shop" data-scene="morning one" data-price="p1" id="shop-guanbing">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-guanbing">
+          <span class="shop-thumb"><img src="img/jidan-guanbing.jpg" alt="正宗鸡蛋灌饼的红色招牌和价目表" width="820" height="820" loading="lazy"><span class="shop-price">6 元起</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">正宗鸡蛋灌饼</span>
+            <span class="shop-blurb">饼皮鼓起来的那一刻，就知道稳了。</span>
+            <span class="shop-chips"><span class="chip">早餐</span><span class="chip">饼类</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-guanbing" hidden>
+          <p>现摊的饼，起泡了才灌蛋，翻面刷酱加生菜。招牌下面那行英文写的是 <em>AUTHEN TIC EGG CAKE</em>——错得很有性格，也算这条街的一个彩蛋。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>加双蛋或者加根烤肠，一顿早饭就够了。</dd></div>
+            <div><dt>提醒</dt><dd>早高峰要等，尽量避开七点半到八点。</dd></div>
+            <div><dt>适合</dt><dd>早餐、上早课之前</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="shop" data-scene="one two" data-price="p2" id="shop-weiyuan">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-weiyuan">
+          <span class="shop-thumb"><img src="img/weiyuan-huangmenji.jpg" alt="味缘黄焖鸡米饭的灯箱门头" width="820" height="820" loading="lazy"><span class="shop-price">十几元</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">味缘黄焖鸡米饭</span>
+            <span class="shop-blurb">一个人的正餐，汤汁拌饭能多吃半碗。</span>
+            <span class="shop-chips"><span class="chip">正餐</span><span class="chip">单人餐</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-weiyuan" hidden>
+          <p>砂锅端上来还在咕嘟，鸡肉炖得烂，土豆吸饱了汤。米饭管够，最后一勺汤拌进去才是正确吃法。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>微辣最稳；加个卤蛋更完整。</dd></div>
+            <div><dt>提醒</dt><dd>饭点人多，尽量早一点或者晚一点。</dd></div>
+            <div><dt>适合</dt><dd>一个人好好吃顿饭</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="shop" data-scene="morning one" data-price="p1" id="shop-youli">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-youli">
+          <span class="shop-thumb"><img src="img/youliyoumian.jpg" alt="有里有面烧饼里脊的红色招牌与三档套餐灯箱" width="820" height="820" loading="lazy"><span class="shop-price">6 元起</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">有里有面 · 烧饼里脊</span>
+            <span class="shop-blurb">烧饼夹里脊，扎实到能当一顿饭。</span>
+            <span class="shop-chips"><span class="chip">烧饼里脊</span><span class="chip">速食</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-youli" hidden>
+          <p>烧饼现烤，外皮酥，里脊厚厚一层压进去。分标准、加量、豪华三档，学生党点标准就够，想吃爽一点再加一档。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>标准起步；配一杯豆浆刚好不干。</dd></div>
+            <div><dt>提醒</dt><dd>烧饼凉了会硬，尽量现买现吃。</dd></div>
+            <div><dt>适合</dt><dd>早餐、中午不想吃正餐的时候</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 8 -->
+      <article class="shop" data-scene="two group" data-price="p2" id="shop-tasiting">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-tasiting">
+          <span class="shop-thumb"><img src="img/tasiting.jpg" alt="塔斯汀中国汉堡的临街门头与堂食区" width="820" height="820" loading="lazy"><span class="shop-price">十几元</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">塔斯汀中国汉堡</span>
+            <span class="shop-blurb">想吃快餐，又不想吃西式连锁的时候。</span>
+            <span class="shop-chips"><span class="chip">汉堡</span><span class="chip">快餐</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-tasiting" hidden>
+          <p>现烤的堡胚有点嚼劲，夹的是中式口味。店里座位多，能坐下来吃完再走，比端着在路上吃舒服。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>店里常有第二份 1 元的活动，两个人一起点更划算（以当天为准）。</dd></div>
+            <div><dt>提醒</dt><dd>晚上八九点之后可能要等位。</dd></div>
+            <div><dt>适合</dt><dd>两个人、几个人懒得挑的时候</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 9 -->
+      <article class="shop" data-scene="one two" data-price="p2" id="shop-guoxian">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-guoxian">
+          <span class="shop-thumb"><img src="img/guoqiao-mixian.jpg" alt="云南过桥米线的门头与砂锅面菜单" width="820" height="820" loading="lazy"><span class="shop-price">十几元</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">云南过桥米线</span>
+            <span class="shop-blurb">砂锅端上来还在滚，天冷就来这一口。</span>
+            <span class="shop-chips"><span class="chip">米线</span><span class="chip">汤粉</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-guoxian" hidden>
+          <p>汤是热油封着的，配菜一样样下进去，米线滑。清汤够鲜，想吃重口可以要酸辣。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>先下肉再下菜，最后放米线；汤别一次加太满。</dd></div>
+            <div><dt>提醒</dt><dd>砂锅很烫，端的时候注意别碰锅边。</dd></div>
+            <div><dt>适合</dt><dd>降温的晚上、一个人吃热汤</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 10 -->
+      <article class="shop" data-scene="morning one" data-price="p1" id="shop-liji">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-liji">
+          <span class="shop-thumb"><img src="img/liji-congbing.jpg" alt="李记香葱大饼的红色招牌，写着葱香十里饼香天下" width="820" height="820" loading="lazy"><span class="shop-price">几块钱</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">李记香葱大饼</span>
+            <span class="shop-blurb">几块钱一张，葱香能飘半条街。</span>
+            <span class="shop-chips"><span class="chip">饼类</span><span class="chip">老牌</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-liji" hidden>
+          <p>招牌写着「葱香十里，饼香天下」，口气不小。饼是现烙的，层次分明，外酥里软，凉了也不难吃。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>按重量买，一个人两三块钱就够。</dd></div>
+            <div><dt>提醒</dt><dd>刚出锅最香；买回去凉了可以自己回锅热一下。</dd></div>
+            <div><dt>适合</dt><dd>早餐、顺路带一份回宿舍</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 11 -->
+      <article class="shop" data-scene="group" data-price="p3" id="shop-jili">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-jili">
+          <span class="shop-thumb"><img src="img/jili-xiabu.jpg" alt="鸡哩虾哺的鸡虾干锅，锅内铺满鸡块与虾" width="820" height="820" loading="lazy"><span class="shop-price">人均三四十</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">鸡哩虾哺</span>
+            <span class="shop-blurb">一锅两吃，吃完鸡虾再涮菜。</span>
+            <span class="shop-chips"><span class="chip">干锅</span><span class="chip">聚餐</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-jili" hidden>
+          <p>干锅上桌先吃鸡和虾，底下的土豆藕片吸饱了酱汁。吃得差不多加汤涮菜，涮菜是自助的——这也是它适合一群人的原因，人多才吃得出性价比。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>三到四个人点一锅，再加两三个涮菜刚好。</dd></div>
+            <div><dt>提醒</dt><dd>饭点要排队，人多先拿号再去逛。</dd></div>
+            <div><dt>适合</dt><dd>一群人聚餐、有人请客</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 12 -->
+      <article class="shop" data-scene="two night one" data-price="p2" id="shop-zhadofu">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-zhadofu">
+          <span class="shop-thumb"><img src="img/zhadofu.jpg" alt="理想中的炸豆腐的脆皮嫩豆腐与小酥肉" width="820" height="820" loading="lazy"><span class="shop-price">人均 12 元</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">理想中的炸豆腐</span>
+            <span class="shop-blurb">脆皮嫩豆腐，两种口味各来一份。</span>
+            <span class="shop-chips"><span class="chip">小吃</span><span class="chip">炸物</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-zhadofu" hidden>
+          <p>豆腐外面炸得起壳，里面还是嫩的。干拌撒的是粉料，捞汁是带汁水的，两种都有人站队，第一次来建议各点一份比一比。旁边还有小酥肉，可以凑一盒。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>小份当零嘴，大份当一顿；加一份小酥肉更过瘾。</dd></div>
+            <div><dt>提醒</dt><dd>刚出锅烫嘴，咬开先吹一下。</dd></div>
+            <div><dt>适合</dt><dd>逛街顺手一盒、两个人分</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 13 -->
+      <article class="shop" data-scene="group" data-price="p3" id="shop-huoguoji">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-huoguoji">
+          <span class="shop-thumb"><img src="img/chaojimowang.jpg" alt="超鸡魔王火锅鸡的铜锅，外圈铺满方便面" width="820" height="820" loading="lazy"><span class="shop-price">人均 35</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">超鸡魔王火锅鸡</span>
+            <span class="shop-blurb">铜锅外圈那圈方便面，是这家的招牌画面。</span>
+            <span class="shop-chips"><span class="chip">火锅鸡</span><span class="chip">聚餐</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-huoguoji" hidden>
+          <p>铜锅中间烧炭，鸡肉围着锅边码一圈。酱香口味不咸、肉嫩，不吃辣也能吃。外圈铺的方便面吸了汤汁，经常比肉还先被抢完。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>两个人点小锅加一份面；三个人以上再考虑大锅。</dd></div>
+            <div><dt>提醒</dt><dd>饭点要排队，等的时间不算长但躲不开。</dd></div>
+            <div><dt>适合</dt><dd>一群人的固定节目</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 14 -->
+      <article class="shop" data-scene="sweet two" data-price="p1" id="shop-baixianglin">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-baixianglin">
+          <span class="shop-thumb"><img src="img/baixianglin.jpg" alt="百香林西点玻璃柜里的蛋挞与酥点" width="820" height="820" loading="lazy"><span class="shop-price">人均 10</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">百香林西点</span>
+            <span class="shop-blurb">饭后收个尾，或者带给室友。</span>
+            <span class="shop-chips"><span class="chip">甜品</span><span class="chip">点心</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-baixianglin" hidden>
+          <p>玻璃柜里一排排泡芙、蛋挞、酥点，都是现烤的，价格对学生很友好。吃完一锅干锅或者火锅鸡之后，走到这儿买两只蛋挞，这一顿才算结束。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>蛋挞和泡芙各来两个，十块钱以内。</dd></div>
+            <div><dt>提醒</dt><dd>刚出炉那批最好；带走别闷在袋子里。</dd></div>
+            <div><dt>适合</dt><dd>饭后甜点、带回宿舍分</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 15 -->
+      <article class="shop" data-scene="one morning" data-price="p2" id="shop-chenyi">
+        <button class="shop-head" type="button" aria-expanded="false" aria-controls="d-chenyi">
+          <span class="shop-thumb"><img src="img/chenyiwai-shazhufen.jpg" alt="郴一碗杀猪粉的米粉与红烧牛肉饭" width="820" height="820" loading="lazy"><span class="shop-price">9.9–12 元</span></span>
+          <span class="shop-meta">
+            <span class="shop-name">郴一碗杀猪粉</span>
+            <span class="shop-blurb">湖南杀猪粉，米粉能续，小料自己加。</span>
+            <span class="shop-chips"><span class="chip">粉面</span><span class="chip">简餐</span></span>
+          </span>
+          <span class="shop-plus" aria-hidden="true"></span>
+        </button>
+        <div class="shop-body" id="d-chenyi" hidden>
+          <p>藏在轩华步行街一楼，走快了容易错过。汤头是重口的，酸辣带一点胡椒的冲，米粉滑，配料给得足，吃不饱可以续粉。想吃米饭也有红烧牛肉饭。</p>
+          <dl class="facts">
+            <div><dt>怎么点</dt><dd>先喝一口原汤，再按口味加酸豆角和辣椒。</dd></div>
+            <div><dt>提醒</dt><dd>默认偏辣，不能吃辣要提前说。</dd></div>
+            <div><dt>适合</dt><dd>早餐、一个人吃碗热的</dd></div>
+          </dl>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="empty" id="empty" hidden>这个组合暂时没有店，换个条件试试。</p>
+  </section>
+
+  <!-- ============ 安排建议 ============ -->
+  <section class="band band-route" id="route">
+    <div class="band-head">
+      <p class="tag"><span>03</span>怎么走</p>
+      <h2>三条路线，照着走就行。</h2>
+      <p class="band-sub">时间是从校区出发算的，价格是人均参考。点每一步，能跳到那家店的详情。</p>
+    </div>
+
+    <div class="route-grid">
+
+      <article class="route route-main">
+        <header class="route-head">
+          <p class="route-lab">路线 A · 夜宵</p>
+          <h3>五十块，从街头吃到街尾</h3>
+          <ul class="route-facts">
+            <li><b>19:00</b> 出发</li><li><b>3</b> 站</li><li><b>约 500 米</b></li><li><b>人均 45</b></li>
+          </ul>
+        </header>
+        <ol class="timeline">
+          <li>
+            <span class="t-time">19:00</span>
+            <div class="t-main">
+              <button class="t-link" type="button" data-target="shop-mianjin">第一家面筋大王</button>
+              <p>先来一把烤面筋，10 元十几串，边走边吃，把胃口打开。</p>
+              <span class="t-cost">10 元</span>
+            </div>
+          </li>
+          <li>
+            <span class="t-time">19:20</span>
+            <div class="t-main">
+              <button class="t-link" type="button" data-target="shop-liuyuan">6 元里脊肉饼</button>
+              <p>主食上场，一个顶饱。排队看着长，其实走得快。</p>
+              <span class="t-cost">6 元</span>
+            </div>
+          </li>
+          <li>
+            <span class="t-time">19:40</span>
+            <div class="t-main">
+              <button class="t-link" type="button" data-target="shop-yangjie">阳姐粥铺</button>
+              <p>一杯红枣莲子粥，把刚才的咸和辣压下去，胃舒服一点。</p>
+              <span class="t-cost">4.5 元</span>
+            </div>
+          </li>
+          <li>
+            <span class="t-time">20:00</span>
+            <div class="t-main">
+              <button class="t-link" type="button" data-target="shop-lige">李哥野摊溜达串</button>
+              <p>收尾留给烧烤。这时候灯全亮了，站着吃，吃完往回走。</p>
+              <span class="t-cost">25 元左右</span>
+            </div>
+          </li>
+        </ol>
+        <p class="route-why"><b>为什么这么排</b>：先咸后甜，最后压在重口上；胃是有顺序的，倒过来吃容易撑。四站都在街的同一侧，不用来回过马路。</p>
+      </article>
+
+      <article class="route">
+        <header class="route-head">
+          <p class="route-lab">路线 B · 一个人</p>
+          <h3>一个人的正经饭</h3>
+          <ul class="route-facts"><li><b>12:00</b> 出发</li><li><b>2</b> 站</li><li><b>约 300 米</b></li><li><b>人均 20</b></li></ul>
+        </header>
+        <ol class="timeline">
+          <li>
+            <span class="t-time">12:00</span>
+            <div class="t-main">
+              <button class="t-link" type="button" data-target="shop-weiyuan">味缘黄焖鸡米饭</button>
+              <p>砂锅上桌还在滚，汤拌饭。想吃粉就换对面的杀猪粉。</p>
+              <span class="t-cost">十几元</span>
+            </div>
+          </li>
+          <li>
+            <span class="t-time">12:30</span>
+            <div class="t-main">
+              <button class="t-link" type="button" data-target="shop-baixianglin">百香林西点</button>
+              <p>两个蛋挞拎回自习室，下午三点饿的时候你会感谢自己。</p>
+              <span class="t-cost">10 元内</span>
+            </div>
+          </li>
+        </ol>
+        <p class="route-why"><b>为什么这么排</b>：不用等人、不用凑单，吃完能直接回教室。</p>
+      </article>
+
+      <article class="route">
+        <header class="route-head">
+          <p class="route-lab">路线 C · 带人</p>
+          <h3>带外地同学来一次</h3>
+          <ul class="route-facts"><li><b>18:00</b> 出发</li><li><b>4 人</b></li><li><b>约 800 米</b></li><li><b>人均 35</b></li></ul>
+        </header>
+        <ol class="timeline">
+          <li>
+            <span class="t-time">18:00</span>
+            <div class="t-main">
+              <button class="t-link" type="button" data-target="shop-jili">鸡哩虾哺 / 超鸡魔王</button>
+              <p>二选一。一锅两吃最像聚餐，人均还压得住。</p>
+              <span class="t-cost">人均 35–40</span>
+            </div>
+          </li>
+          <li>
+            <span class="t-time">19:40</span>
+            <div class="t-main">
+              <button class="t-link" type="button" data-target="shop-baixianglin">百香林西点</button>
+              <p>打包点心，边走边吃，路上不冷场。</p>
+              <span class="t-cost">10 元</span>
+            </div>
+          </li>
+          <li>
+            <span class="t-time">20:00</span>
+            <div class="t-main">
+              <button class="t-link" type="button" data-target="shop-liji">李记香葱大饼</button>
+              <p>带走一张大饼，第二天早饭也有了。</p>
+              <span class="t-cost">几块钱</span>
+            </div>
+          </li>
+        </ol>
+        <p class="route-why"><b>为什么这么排</b>：一锅两吃最像正经请客；走之前带点能拎走的东西，比空手回宿舍体面。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-brand">龙祥街食鉴</p>
+      <p class="foot-note">洛阳 · 开元大道 · 面向开元校区附近大学生的觅食记录。<br>店都是我自己去吃过的，口味很主观，仅供参考。</p>
+    </div>
+    <div>
+      <p class="foot-h">关于信息</p>
+      <p class="foot-note">人均为参考区间，价位以店内为准；出摊和营业时间会变，去之前留意一下。步行距离为从校区出发的估算值。</p>
+    </div>
+    <div>
+      <p class="foot-h">关于图片</p>
+      <p class="foot-note">店铺实景为本人拍摄；部分店铺配图引自公开点评平台（已裁去平台界面与用户信息），仅作菜品示意。</p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>更新于 2026 年 12 月</span>
+    <span>© 本页内容为个人探店整理</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
