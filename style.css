@@ -545,6 +545,17 @@ a { color: inherit; }
   .route-main .timeline { display: grid; grid-template-columns: 1fr 1fr; gap: 0 30px; }
   .street-grid { grid-template-columns: 1fr; gap: 34px; }
   .street-map { max-width: 430px; }
+  .band { padding-top: 84px; padding-bottom: 84px; }
+}
+
+/* 平板竖屏 / 窄窗口：首屏不要挤成两列 */
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 30px; }
+  .hero-copy { order: 1; }
+  .hero-figure { order: 2; }
+  .hero-figure::before { inset: 10px -10px -10px 10px; }
+  .hero-figure img { aspect-ratio: 16 / 10; max-height: none; object-position: 50% 24%; }
+  .hero-figure figcaption { margin-top: 12px; }
 }
 
 @media (max-width: 760px) {
